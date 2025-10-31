@@ -1,0 +1,13 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=0f0dc04e_002Df2b4_002D46e4_002Da371_002D35d00fc3def3/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="TworzyObiektBohater_Test" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;MSTest::8BFDC6AF-52F8-44AB-8C27-E49316AB82D7::net9.0::OOPZadanie1.Tests.Test1.TworzyObiektBohater_Test&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c552d1fa_002D471e_002D4261_002Da71a_002D52acdf88e06f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="TworzyObiektBohater_Test #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;MSTest::8BFDC6AF-52F8-44AB-8C27-E49316AB82D7::net9.0::OOPZadanie1.Tests.Test1.TworzyObiektBohater_Test&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;MSTest::8BFDC6AF-52F8-44AB-8C27-E49316AB82D7::net9.0::OOPZadanie1.Tests.Test1.SprawdzaPoprawnoscImienia_Test&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;MSTest::8BFDC6AF-52F8-44AB-8C27-E49316AB82D7::net9.0::OOPZadanie1.Tests.Test1.SprawdzaWalidacjeKonstruktora_Test&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
